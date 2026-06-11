@@ -1,0 +1,5 @@
+Primero probé registrar un reporte usando POST en Postman. Envié un JSON con "tipo": "Infraestructura" 
+y "descripcion": "Daño en alumbrado público". El servidor respondió 201, lo que indica que se creó el 
+recurso. Después hice GET a /reportes para consultar. El servidor me devolvió un arreglo JSON con el 
+reporte que acababa de crear, incluyendo su id automático. Esto comprueba que la API recibe datos, los 
+guarda y permite consultarlos después.

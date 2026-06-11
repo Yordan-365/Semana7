@@ -1,0 +1,4 @@
+{
+    "tipo":"Infraestructura"
+"descripcion":" la via de la comunidad de Camilo Torres esta llena de huecos y el agua no drena"
+}
